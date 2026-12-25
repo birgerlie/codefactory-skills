@@ -1,6 +1,6 @@
 ---
 name: codefactory
-description: Plan, implement, review and verify software changes using existing project patterns. Use for feature integration, architecture audits, refactoring, design continuity, pilot evaluation and release readiness.
+description: Plan, implement, review and verify software changes using existing project patterns. Use for repository onboarding, impact analysis, feature integration, architecture audits, refactoring, design continuity, pilot evaluation and release readiness.
 ---
 
 # Code Factory
@@ -13,7 +13,19 @@ Select the requested workflow below or infer it from the task. Read that file an
 4. Use roles as perspectives in your own analysis. Never invent independent reviewers, user observations or approvals. Name the strongest objection when it affects the decision.
 5. Lead with the result. Cite paths, checks and observed outcomes. Distinguish verified behavior, assumptions and remaining risks. If a check cannot run, explain the gap and give the next useful test.
 
+Read relevant parts of `.codefactory/PROJECT.md` or the existing project map. Verify references against current code. Follow the [local history rules](references/repository.md). Save only when requested.
+
 ## Workflows
+
+- [`onboard` · Map an existing repository](references/flows/onboard.md)
+- [`understand` · Trace a module or user journey](references/flows/understand.md)
+- [`conventions` · Discover project conventions](references/flows/conventions.md)
+- [`patterns` · Classify implementation patterns](references/flows/patterns.md)
+- [`references` · Find reference implementations](references/flows/references.md)
+- [`impact` · Assess change impact](references/flows/impact.md)
+- [`consistency` · Check architectural consistency](references/flows/consistency.md)
+- [`refresh` · Refresh repository knowledge](references/flows/refresh.md)
+- [`health` · Review repository health over time](references/flows/health.md)
 
 - [`overview` · Prioritize work across projects](references/flows/overview.md)
 - [`standup` · Prepare a daily standup](references/flows/standup.md)

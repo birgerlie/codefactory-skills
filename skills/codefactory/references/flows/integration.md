@@ -11,3 +11,5 @@ Give a reference, baseline, strategy, alternative, before and after evidence, in
 **Engineering** · [Start with the existing system](../engineering/existing-system-first.md) · [Identify established patterns](../engineering/pattern-discovery.md) · [Choose how to integrate](../engineering/integration-strategy.md) · [Preserve the user journey](../engineering/design-continuity.md) · [Verify integration](../engineering/integration-review.md) · [Engineering standards](../engineering/index.md)
 
 **Roles** · [Architect](../roles/architect.md) · [Product designer](../roles/design.md) · [Code reviewer](../roles/review.md)
+
+Check [impact](impact.md) before changes and [consistency](consistency.md) afterward. [Refresh](refresh.md) stale project knowledge.

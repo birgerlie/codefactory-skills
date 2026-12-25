@@ -11,3 +11,5 @@ Show behavior before and after, affected files, commands and results. List unver
 **Engineering** · [Engineering standards](../engineering/index.md) · [Name things by meaning](../engineering/naming.md) · [Protect stored invariants](../engineering/data.md) · [Maintain contracts](../engineering/api.md) · [Start with the existing system](../engineering/existing-system-first.md) · [Choose how to integrate](../engineering/integration-strategy.md) · [Verify integration](../engineering/integration-review.md)
 
 **Roles** · [Frontend engineer](../roles/frontend.md) · [Backend engineer](../roles/backend.md) · [Database engineer](../roles/database.md)
+
+Check [impact](impact.md) before changes and [consistency](consistency.md) afterward. [Refresh](refresh.md) stale project knowledge.

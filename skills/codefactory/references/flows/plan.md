@@ -11,3 +11,5 @@ List observable acceptance criteria with stable IDs, owners, dependencies, verif
 **Engineering** · [Engineering standards](../engineering/index.md) · [Design module boundaries](../engineering/architecture.md) · [Test observable behavior](../engineering/testing.md) · [Start with the existing system](../engineering/existing-system-first.md) · [Identify established patterns](../engineering/pattern-discovery.md) · [Choose how to integrate](../engineering/integration-strategy.md)
 
 **Roles** · [Product manager](../roles/product.md) · [Architect](../roles/architect.md) · [Engineering manager](../roles/manager.md)
+
+Check [impact](impact.md) before changes and [consistency](consistency.md) afterward. [Refresh](refresh.md) stale project knowledge.

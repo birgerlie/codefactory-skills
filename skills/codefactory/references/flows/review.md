@@ -11,3 +11,5 @@ Lead with findings ordered by impact. Include file and line, trigger, consequenc
 **Engineering** · [Engineering standards](../engineering/index.md) · [Name things by meaning](../engineering/naming.md) · [Check maintainability](../engineering/quality.md) · [Enforce access at the boundary](../engineering/security.md) · [Verify integration](../engineering/integration-review.md) · [Preserve the user journey](../engineering/design-continuity.md)
 
 **Roles** · [Code reviewer](../roles/review.md) · [Security reviewer](../roles/security.md) · [Test engineer](../roles/qa.md)
+
+Check [impact](impact.md) before changes and [consistency](consistency.md) afterward. [Refresh](refresh.md) stale project knowledge.
