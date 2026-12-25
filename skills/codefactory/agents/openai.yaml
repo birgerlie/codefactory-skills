@@ -1,0 +1,4 @@
+interface:
+  display_name: "Code Factory"
+  short_description: "Plan, integrate, review, and verify changes in existing projects"
+  default_prompt: "Use $codefactory to find the closest existing feature and plan a change with a regression test."
